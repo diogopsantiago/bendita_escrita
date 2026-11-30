@@ -1,26 +1,26 @@
-# Bendita Escrita — Proposta Visual, Briefing e Especificação do Projeto
+# Bendita Escrita — Especificação Completa do Projeto (PRD & Briefing)
 
-> **"Palavras que ganham forma. Afeto que se leva por aí."**  
-> Loja virtual • Compras pelo WhatsApp • Identidade rústica e acolhedora
+> **"Palavras, caminhos e um tanto de Minas."**  
+> Loja virtual • Compras pelo WhatsApp (`+55 35 98437-5137`) • Identidade rústica, autoral e acolhedora
 
 ---
 
 ## 1. Visão Geral e Essência da Marca
 
-Desenvolver uma loja virtual para a **Bendita Escrita**, com identidade visual própria, que apresente os produtos, valorize a história da marca e permita que os clientes façam seus pedidos diretamente pelo WhatsApp.
+Desenvolver e consolidar a loja virtual da **Bendita Escrita**, com identidade visual própria, que apresente os produtos, valorize a história da marca e permita que os clientes façam seus pedidos de forma humanizada e direta pelo WhatsApp oficial da Gi (`+55 35 98437-5137`).
 
 ### Diretriz Central
-A Bendita Escrita **não deve parecer apenas uma loja de produtos personalizados**. O site precisa transmitir sua origem, a amizade entre suas criadoras, o território mineiro (Paraisópolis / Serra da Mantiqueira / Caminho da Fé) e uma maneira acolhedora de enxergar a vida.
+A Bendita Escrita **não deve parecer apenas uma loja genérica de personalizados ou souvenir**. O site transmite sua origem, a amizade entre suas criadoras, o território mineiro (Paraisópolis / Serra da Mantiqueira / Caminho da Fé / Luminosa) e uma maneira acolhedora de enxergar a vida através de **três universos principais**:
+1. 🥾 **Caminho da Fé**
+2. ⛰️ **Um tanto de Minas** (Minas / Mantiqueira / Paraisópolis)
+3. 📚 **Entre Páginas e Palavras** (Leitura, livros e escrita)
 
-Nesta **primeira etapa (MVP)**, não é necessário implementar pagamento online, carrinho de compras complexo ou cálculo automático de frete. A prioridade é entregar uma loja bonita, funcional, responsiva, de baixo custo de manutenção e com estrutura preparada para crescer.
+Nesta primeira etapa (MVP), o foco é entregar uma loja bonita, funcional, responsiva, de baixo custo de manutenção, com pedidos via WhatsApp e estrutura preparada para expansão futura (pagamento online e frete).
 
 ---
 
-## 2. Sobre a Marca e Nossa História
+## 2. Nossa História e Identidade Institucional
 
-A **Bendita Escrita** é uma marca de produtos personalizados e presentes com frases, palavras e mensagens que carregam afeto, identidade e significado. A proposta é transformar objetos simples em lembranças especiais com personalidade.
-
-### Texto Institucional ("Nossa História")
 > Algumas histórias começam com uma ideia. Outras começam com uma amizade. A nossa tem um pouco dos dois.
 >
 > Somos **Dri e Gi**, amigas há quase três décadas, unidas por tantos caminhos, histórias e afetos.
@@ -40,16 +40,18 @@ A **Bendita Escrita** é uma marca de produtos personalizados e presentes com fr
 > Porque acreditamos que uma palavra pode ficar, uma lembrança pode aquecer o coração e um simples objeto pode carregar muito mais do que imaginamos.
 >
 > **Bendita Escrita.**  
-> *Palavras que ganham forma. Afeto que se leva por aí.*
+> *Palavras, caminhos e um tanto de Minas.*
 
 ---
 
 ## 3. Direção Visual e Identidade
 
-A estética deve transmitir **acolhimento, afeto, simplicidade, autenticidade, inspiração mineira e elegância sem excessos**.
+A estética transmite **acolhimento, afeto, simplicidade, autenticidade, inspiração mineira e elegância sem excessos**:
+- **Minas sem caricatura.**
+- **Fé sem ficar excessivamente religiosa.**
+- **Literatura sem parecer uma livraria.**
 
 ### Paleta de Cores
-
 | Cor | Código Hex | Uso Sugerido |
 | :--- | :--- | :--- |
 | **Creme** | `#F3EDE2` | Fundos principais e áreas de respiro |
@@ -58,100 +60,62 @@ A estética deve transmitir **acolhimento, afeto, simplicidade, autenticidade, i
 | **Verde-oliva** | `#73785A` | Elementos de apoio e tags |
 | **Areia** | `#D8C6A8` | Fundos secundários, cards e divisórias |
 
-### Tipografia
-* **Preferência:** Fontes serifadas, delicadas, retas e com inspiração vintage (ex.: *Lora*, *Playfair Display*, *Merriweather* ou *Cormorant Garamond* combinadas com sans-serif limpa para textos corridos).
-* **Evitar:** Fontes cursivas, itálicas em excesso ou excessivamente ornamentadas.
-* **Diretriz de Layout:** Boa legibilidade, hierarquia visual clara e bastante espaço em branco (respiro).
-
-### Fotografia e Elementos Visuais
-* Fotografias naturais, com luz suave e os produtos como protagonistas.
-* Cenários com madeira, linho, livros, café, flores e elementos que transmitam aconchego.
-* Evitar excesso de elementos decorativos, filtros fortes ou aparência artificial.
+### Tipografia e Estética
+- Fontes serifadas, delicadas, retas e com inspiração vintage.
+- Bastante espaço em branco (respiro) entre os elementos.
+- Fotografias naturais, com luz suave e os produtos como protagonistas.
 
 ---
 
-## 4. Arquitetura e Estrutura do Site
+## 4. Arquitetura, Funcionalidades e Atualizações do Site
 
-### 4.1. Página Inicial (Home)
-* Cabeçalho com logotipo **Bendita Escrita** e menu de navegação limpo.
-* Banner principal de destaque com a frase: *"Palavras que ganham forma. Afeto que se leva por aí."* e botão de ação **"Conheça nossos produtos"**.
-* Seção de categorias e produtos em destaque.
-* Bloco editorial com apresentação breve da marca e conexão com Paraisópolis / Caminho da Fé.
-* Convite visual para acompanhar o Instagram (`@benditaescrita`).
-* Botão flutuante do WhatsApp sempre acessível.
+### 4.1. Página Inicial (Home) & Imagens Oficiais
+- **Banner principal (Hero):** Foto tirada em Dona Inês (Luminosa), preservando as montanhas, a luz do amanhecer, a vegetação e o pequeno marco religioso (`imagens/hero_dona_ines.png`).
+- **Selo e Frase Hero:** 
+  - Selo: *"Feito com afeto em Paraisópolis - MG"*
+  - Frase principal: *"Palavras, caminhos e um tanto de Minas."*
+- **Seção "Nossa Origem":** Foto do atelier / processo criativo (`imagens/origem_atelier.png`), retratando amizade, escrita manual, bags, canecas e materiais artesanais.
 
-### 4.2. Nossa Loja (Catálogo)
-Organização por categorias com suporte para expansão futura:
-1. **Ecobags** (Produtos já lançados)
-2. **Canecas** (Em fase de produção — incluir como "Em breve" ou sob encomenda, conforme definição final)
-3. **Camisetas** (Futura coleção)
-4. **Presentes e outras criações**
+### 4.2. Organização por Coleções / Universos
+Os produtos são organizados e filtrados nas três coleções oficiais:
+1. **🥾 Caminho da Fé:** Caminhada, peregrinação, fé e experiências no caminho.
+2. **⛰️ Um tanto de Minas:** Identidade regional, Mantiqueira, Paraisópolis e humor mineiro.
+3. **📚 Entre Páginas e Palavras:** Livros, leitura, escrita e relação afetiva com as palavras.
 
-### 4.3. Página de Produto
-* Galeria com fotografia principal e imagens secundárias.
-* Nome do produto, descrição afetiva, especificações e preço.
-* Indicador de disponibilidade (ex.: *Pronta entrega*, *Sob encomenda* ou *Em produção*).
-* Botão principal **"Quero comprar pelo WhatsApp"** com mensagem pré-preenchida:
-  > `Olá! Vim pelo site da Bendita Escrita e gostaria de saber mais sobre [nome do produto].`
+### 4.3. Preços Oficiais Atualizados
+- **Ecobags / bags:** R$ 40,00
+- **Canecas:** R$ 30,00
 
-### 4.4. Nossa História
-* Página dedicada à história de Dri e Gi, Paraisópolis (MG), Serra da Mantiqueira e Caminho da Fé.
-* **Nota visual:** Utilizar fotografias autênticas das criadoras no Caminho da Fé ou paisagens reais das montanhas da Mantiqueira e momentos de escrita, reforçando a verdade e o calor humano da narrativa.
-
-### 4.5. Contato e Atendimento
-* Link direto para WhatsApp.
-* Instagram oficial: [@benditaescrita](https://www.instagram.com/benditaescrita/).
-* Informações claras sobre prazos, encomendas e envio/retirada.
+### 4.4. Jornada de Compra e WhatsApp
+- **Contato oficial:** WhatsApp da Gi (`+55 35 98437-5137`).
+- **Botões de Compra:** Direcionam para o WhatsApp com mensagens automáticas pré-preenchidas:
+  - Para bags: *"Oi! Vim pelo site da Bendita Escrita e gostaria de comprar a bag [nome do produto]."*
+  - Para canecas: *"Oi! Vim pelo site da Bendita Escrita e gostaria de comprar a caneca [nome do produto]."*
 
 ---
 
-## 5. Catálogo Inicial e Imagens Extraídas (`./imagens/`)
+## 5. Catálogo de Produtos e Recursos Visuais (`./imagens/`)
 
-As 12 imagens extraídas do briefing original foram organizadas na pasta `imagens/` conforme abaixo:
+### Categoria: Ecobags (R$ 40,00)
+1. `imagens/01_ecobag_o_mundo_e_maior_depois_de_um_livro.png` — *"O mundo é maior depois de um Livro"*
+2. `imagens/02_ecobag_que_todo_dia_seja_natal.png` — *"Que todo dia seja Natal"*
+3. `imagens/03_ecobag_fui_ao_encontro_de_maria.png` — *"Fui ao encontro de Maria e encontrei um pouco mais de mim"*
+4. `imagens/04_ecobag_jesus_nao_mudou_o_caminho.png` — *"Jesus não mudou o caminho, mudou quem caminhava"*
+5. `imagens/05_ecobag_trem_de_carregar_trem.png` — *"Trem de Carregar Trem"*
+6. `imagens/06_ecobag_o_caminho_da_fe_termina.png` — *"O Caminho da Fé termina, o que ele desperta permanece"*
 
-### Categoria: Ecobags
-1. `imagens/01_ecobag_o_mundo_e_maior_depois_de_um_livro.png` — Ecobag *"O mundo é maior depois de um Livro — Paraisópolis - MG"*
-2. `imagens/02_ecobag_que_todo_dia_seja_natal.png` — Ecobag *"Que todo dia seja Natal — Caminho da Fé – Paraisópolis – MG"*
-3. `imagens/03_ecobag_fui_ao_encontro_de_maria.png` — Ecobag *"Fui ao encontro de Maria e encontrei um pouco mais de mim — Caminho da Fé – Paraisópolis MG"*
-4. `imagens/04_ecobag_jesus_nao_mudou_o_caminho.png` — Ecobag *"Jesus não mudou o caminho, mudou quem caminhava — Caminho da Fé – Paraisópolis – MG"*
-5. `imagens/05_ecobag_trem_de_carregar_trem.png` — Ecobag *"Trem de Carregar Trem"*
-6. `imagens/06_ecobag_o_caminho_da_fe_termina.png` — Ecobag *"O Caminho da Fé termina, o que ele desperta permanece — Caminho da Fé – Paraisópolis · MG"*
+### Categoria: Canecas (R$ 30,00)
+7. `imagens/07_caneca_trem_de_beber_trem.png` — *"Trem de Beber Trem"*
+8. `imagens/08_caneca_caminhei_rezei_e_lembrei_de_voce.png` — *"Caminhei, rezei e lembrei de você"*
+9. `imagens/09_caneca_cafe_com_nossa_senhora_aparecida.png` — *"Café com Nossa Senhora Aparecida"*
+10. `imagens/10_caneca_sem_pressa_e_sem_pausa.png` — *"Sem pressa e sem pausa"*
 
-### Categoria: Canecas *(Em produção — validar exibição no lançamento)*
-7. `imagens/07_caneca_trem_de_beber_trem.png` — Caneca *"Trem de Beber Trem — Caminho da Fé – Paraisópolis – MG"*
-8. `imagens/08_caneca_caminhei_rezei_e_lembrei_de_voce.png` — Caneca *"Caminhei, rezei e lembrei de você — Caminho da Fé – Paraisópolis - MG"*
-9. `imagens/09_caneca_cafe_com_nossa_senhora_aparecida.png` — Caneca *"Café com Nossa Senhora Aparecida — Caminho da Fé – Paraisópolis - MG"*
-10. `imagens/10_caneca_sem_pressa_e_sem_pausa.png` — Caneca *"Sem pressa e sem pausa — Caminho da Fé – Paraisópolis – MG"*
-
-### Referências Visuais e Atmosfera ("Nossa História")
-11. `imagens/11_inspiracao_serra_da_mantiqueira_caminho.png` — Paisagem das montanhas da Serra da Mantiqueira / estrada de terra do Caminho da Fé.
-12. `imagens/12_inspiracao_escrita_caderno_cafe.png` — Cena editorial de escrita manual em caderno sobre mesa de madeira com café e plantas.
+### Fotografias Institucionais
+11. `imagens/hero_dona_ines.png` — Banner principal (Dona Inês / Luminosa).
+12. `imagens/origem_atelier.png` — Seção Nossa Origem (Atelier / Amizade / Criação).
 
 ---
 
-## 6. Requisitos Funcionais e Técnicos
-
-* **Responsividade:** Layout *mobile-first*, adaptado para celular, tablet e desktop.
-* **Gestão de Catálogo:** Estrutura simples para atualizar fotos, preços, descrições e disponibilidade sem complexidade técnica.
-* **Escalabilidade:** Arquitetura preparada para receber checkout/pagamento online e cálculo de frete em fases futuras.
-* **Jornada de Compra:** Acesso → Descoberta da marca/categorias → Visualização do produto → Clique no botão WhatsApp com mensagem automática → Fechamento humano.
-
----
-
-## 7. Checklist de Materiais Pendentes e Entregáveis
-
-### Materiais a serem fornecidos pela Bendita Escrita
-- [ ] Logotipo em alta resolução ou arquivo vetorial (SVG/PNG transparente).
-- [ ] Fotos reais das ecobags já produzidas (complementando os mockups/fotos atuais).
-- [ ] Definição sobre exibição das canecas em produção e fotos das camisetas quando prontas.
-- [ ] Tabela final de preços, dimensões/materiais e descrições de cada item.
-- [ ] Número oficial de WhatsApp para atendimento.
-- [ ] Fotografias autênticas da Dri e Gi (preferencialmente na Serra da Mantiqueira / Caminho da Fé) para a página *Nossa História*.
-
-### Entregáveis ao Concluir o Projeto
-- [ ] Site publicado, responsivo e testado em dispositivos móveis.
-- [ ] Acesso administrativo para edição de produtos, preços e disponibilidade.
-- [ ] Credenciais de domínio e hospedagem em nome das responsáveis pela marca.
-- [ ] Código-fonte e arquivos do projeto organizados.
-- [ ] Guia rápido (manual/vídeo) de como atualizar produtos e informações.
-- [ ] Relatório transparente de custos recorrentes (domínio e hospedagem).
+## 6. Histórico de Documentação do Projeto
+- **Briefing Inicial (`updates/2026_11_24/start.md` & `Briefing_Site_Bendita_Escrita.docx`):** Especificações base, escopo de MVP, paleta de cores e estrutura conceitual.
+- **Ajustes e Evolução (`updates/2026_11_30/update.md` & `Ajustes1–BenditaEscrita–30_11.docx`):** Atualização de preços (R$ 40 / R$ 30), definição dos três universos da marca, novas fotografias institucionais e personalização das mensagens de WhatsApp.

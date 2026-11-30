@@ -614,8 +614,29 @@ footer {
 
 /* ================= Responsive Design ================= */
 @media (max-width: 768px) {
+  nav {
+    position: relative;
+  }
+
   nav ul {
     display: none;
+    position: absolute;
+    top: calc(100% + 1.2rem);
+    right: -1rem;
+    background-color: var(--color-creme);
+    flex-direction: column;
+    width: 240px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px rgba(89, 71, 53, 0.15);
+    border: 1px solid var(--color-areia);
+    border-radius: 8px;
+    gap: 1.2rem;
+    align-items: flex-start;
+    z-index: 200;
+  }
+
+  nav ul.active {
+    display: flex;
   }
   
   .mobile-menu-toggle {

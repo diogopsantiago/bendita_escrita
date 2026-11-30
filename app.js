@@ -6,102 +6,119 @@ const products = [
   {
     id: 1,
     title: "Ecobag: O mundo é maior depois de um livro",
-    category: "ecobags",
-    tag: "Ecobags",
-    price: "R$ 59,90",
+    category: "palavras",
+    tag: "Entre Páginas e Palavras",
+    price: "R$ 40,00",
     image: "imagens/01_ecobag_o_mundo_e_maior_depois_de_um_livro.png",
     description: "Ecobag em algodão cru com estampa exclusiva: 'O mundo é maior depois de um Livro — Paraisópolis - MG'. Resistente, prática e cheia de significado para carregar suas leituras e afetos por onde você for."
   },
   {
     id: 2,
     title: "Ecobag: Que todo dia seja Natal",
-    category: "ecobags",
-    tag: "Ecobags",
-    price: "R$ 59,90",
+    category: "caminho-da-fe",
+    tag: "Caminho da Fé",
+    price: "R$ 40,00",
     image: "imagens/02_ecobag_que_todo_dia_seja_natal.png",
     description: "Inspirada na magia dos encontros e no Caminho da Fé (Paraisópolis – MG), esta ecobag carrega a mensagem 'Que todo dia seja Natal'. Confeccionada com tecido sustentável e toque acolhedor."
   },
   {
     id: 3,
     title: "Ecobag: Fui ao encontro de Maria",
-    category: "ecobags",
-    tag: "Ecobags",
-    price: "R$ 59,90",
+    category: "caminho-da-fe",
+    tag: "Caminho da Fé",
+    price: "R$ 40,00",
     image: "imagens/03_ecobag_fui_ao_encontro_de_maria.png",
     description: "'Fui ao encontro de Maria e encontrei um pouco mais de mim'. Um tributo aos passos dados no Caminho da Fé em Paraisópolis - MG, unindo fé, introspecção e carinho."
   },
   {
     id: 4,
     title: "Ecobag: Jesus não mudou o caminho",
-    category: "ecobags",
-    tag: "Ecobags",
-    price: "R$ 59,90",
+    category: "caminho-da-fe",
+    tag: "Caminho da Fé",
+    price: "R$ 40,00",
     image: "imagens/04_ecobag_jesus_nao_mudou_o_caminho.png",
     description: "'Jesus não mudou o caminho, mudou quem caminhava'. Uma ecobag reflexiva e profunda, nascida entre as montanhas da Serra da Mantiqueira."
   },
   {
     id: 5,
     title: "Ecobag: Trem de Carregar Trem",
-    category: "ecobags",
-    tag: "Ecobags",
-    price: "R$ 59,90",
+    category: "minas",
+    tag: "Um tanto de Minas",
+    price: "R$ 40,00",
     image: "imagens/05_ecobag_trem_de_carregar_trem.png",
     description: "Com um toque genuinamente mineiro, a ecobag 'Trem de Carregar Trem' celebra a simplicidade e a alegria de carregar o essencial com estilo e afeto."
   },
   {
     id: 6,
     title: "Ecobag: O Caminho da Fé termina...",
-    category: "ecobags",
-    tag: "Ecobags",
-    price: "R$ 59,90",
+    category: "caminho-da-fe",
+    tag: "Caminho da Fé",
+    price: "R$ 40,00",
     image: "imagens/06_ecobag_o_caminho_da_fe_termina.png",
     description: "'O Caminho da Fé termina, o que ele desperta permanece'. Leve para a sua rotina a lembrança viva dos momentos de transformação e paz."
   },
   {
     id: 7,
     title: "Caneca: Trem de Beber Trem",
-    category: "canecas",
-    tag: "Canecas",
-    price: "R$ 44,90",
+    category: "minas",
+    tag: "Um tanto de Minas",
+    price: "R$ 30,00",
     image: "imagens/07_caneca_trem_de_beber_trem.png",
     description: "Caneca de cerâmica esmaltada com a frase 'Trem de Beber Trem — Caminho da Fé – Paraisópolis – MG'. Perfeita para saborear um bom café mineiro nas manhãs aconchegantes."
   },
   {
     id: 8,
     title: "Caneca: Caminhei, rezei e lembrei de você",
-    category: "canecas",
-    tag: "Canecas",
-    price: "R$ 44,90",
+    category: "caminho-da-fe",
+    tag: "Caminho da Fé",
+    price: "R$ 30,00",
     image: "imagens/08_caneca_caminhei_rezei_e_lembrei_de_voce.png",
     description: "'Caminhei, rezei e lembrei de você'. Um presente delicado e afetuoso para demonstrar carinho a quem mora no seu coração."
   },
   {
     id: 9,
     title: "Caneca: Café com Nossa Senhora Aparecida",
-    category: "canecas",
-    tag: "Canecas",
-    price: "R$ 44,90",
+    category: "caminho-da-fe",
+    tag: "Caminho da Fé",
+    price: "R$ 30,00",
     image: "imagens/09_caneca_cafe_com_nossa_senhora_aparecida.png",
     description: "Caneca inspirada na fé e na devoção do Caminho da Fé em Paraisópolis - MG. Um convite à oração e à pausa diária com muito significado."
   },
   {
     id: 10,
     title: "Caneca: Sem pressa e sem pausa",
-    category: "canecas",
-    tag: "Canecas",
-    price: "R$ 44,90",
+    category: "minas",
+    tag: "Um tanto de Minas",
+    price: "R$ 30,00",
     image: "imagens/10_caneca_sem_pressa_e_sem_pausa.png",
     description: "'Sem pressa e sem pausa' — o ritmo perfeito para caminhar pela vida e apreciar cada gole de café com serenidade e alma leve."
   }
 ];
 
-const WHATSAPP_NUMBER = "5535999999999"; // Substituir pelo número real se necessário
+const WHATSAPP_NUMBER = "5535984375137"; // WhatsApp da Gi
 
 document.addEventListener("DOMContentLoaded", () => {
   renderProducts("all");
   setupFilters();
   setupModal();
+  setupMobileMenu();
 });
+
+function setupMobileMenu() {
+  const toggleBtn = document.querySelector(".mobile-menu-toggle");
+  const navMenu = document.querySelector("nav ul");
+  if (!toggleBtn || !navMenu) return;
+
+  toggleBtn.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+  });
+
+  navMenu.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("active");
+    });
+  });
+}
 
 function renderProducts(category) {
   const grid = document.getElementById("products-grid");
@@ -125,7 +142,7 @@ function renderProducts(category) {
         <div class="product-footer">
           <span class="product-price">${product.price}</span>
           <button class="btn-whatsapp-small" onclick="buyViaWhatsApp('${product.title}')">
-            <i class="fab fa-whatsapp"></i> Comprar
+            <i class="fab fa-whatsapp"></i> Pedir pelo WhatsApp
           </button>
         </div>
       </div>
@@ -147,7 +164,9 @@ function setupFilters() {
 }
 
 function buyViaWhatsApp(productTitle) {
-  const message = encodeURIComponent(`Olá! Vim pelo site da Bendita Escrita e gostaria de saber mais sobre ${productTitle}.`);
+  const isCaneca = productTitle.toLowerCase().includes("caneca");
+  const produtoTipo = isCaneca ? "caneca" : "bag";
+  const message = encodeURIComponent(`Oi! Vim pelo site da Bendita Escrita e gostaria de comprar a ${produtoTipo} ${productTitle}.`);
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
   window.open(url, "_blank");
 }

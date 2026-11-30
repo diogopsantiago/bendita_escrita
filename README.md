@@ -1,43 +1,49 @@
 # Bendita Escrita
 
-> **"Palavras que ganham forma. Afeto que se leva por aí."**
+> **"Palavras, caminhos e um tanto de Minas."**
 
 Repositório oficial para o desenvolvimento do site institucional e loja virtual da **Bendita Escrita** — marca de produtos personalizados e presentes com mensagens que carregam afeto, identidade e significado, nascida em Paraisópolis, na Serra da Mantiqueira e inspirada pelo Caminho da Fé.
 
 ---
 
-## 📌 Documentação do Projeto
-O escopo detalhado, direcionamento visual, arquitetura, catálogo de produtos e requisitos estão documentados no arquivo **[PROJECT.md](./PROJECT.md)**.
+## 📌 Documentação e Histórico de Versões
+- **[PROJECT.md](./PROJECT.md)**: Especificação completa e PRD consolidado do projeto.
+- **[updates/2026_11_24/start.md](./updates/2026_11_24/start.md)**: Briefing e proposta visual inicial.
+- **[updates/2026_11_30/update.md](./updates/2026_11_30/update.md)**: Relatório de ajustes e diretrizes atualizadas (30/11).
 
 ---
 
 ## 🚀 Funcionalidades Principais (MVP)
 - **Apresentação Institucional:** História da marca, conexão com Paraisópolis (MG), Serra da Mantiqueira e Caminho da Fé (Dri & Gi).
-- **Catálogo de Produtos:** Organizado por categorias (Ecobags, Canecas, Camisetas, Presentes e outras criações).
-- **Jornada de Compra via WhatsApp:** Botão de compra em cada produto que direciona para o WhatsApp com mensagem automática pré-preenchida (`"Olá! Vim pelo site da Bendita Escrita e gostaria de saber mais sobre [nome do produto]."`).
+- **Organização por Coleções / Universos**: Filtros interativos por **🥾 Caminho da Fé**, **⛰️ Um tanto de Minas** e **📚 Entre Páginas e Palavras**.
+- **Preços Oficiais Atualizados**: Ecobags por R$ 40,00 e Canecas por R$ 30,00.
+- **Jornada de Compra via WhatsApp**: Botões de pedido direcionados ao WhatsApp oficial da Gi (`+55 35 98437-5137`) com mensagens automáticas pré-preenchidas para bags e canecas.
 - **Responsividade:** Design otimizado para dispositivos móveis (*mobile-first*), tablets e desktops.
 
 ---
 
-## 🛠️ Tecnologias e Estrutura
-- **Frontend:** HTML5, CSS3 / Vanilla CSS (estética rústica, acolhedora e minimalista com paleta em tons de creme, marrom, terracota e verde-oliva).
-- **Hospedagem / Gestão:** Plataforma amigável para atualização simplificada de produtos, fotos e preços pelas responsáveis da marca.
-- **Documentação:** 
-  - `Briefing_Site_Bendita_Escrita.docx` (Briefing original)
-  - `PROJECT.md` (Especificação completa e PRD)
+## 🛠️ Tecnologias e Estrutura Visual
+- **Frontend:** HTML5, CSS3 / Vanilla CSS (estética rústica, acolhedora e minimalista com paleta em tons naturais e terrosos).
+- **Imagens Oficiais Atualizadas:** 
+  - Hero (Dona Inês / Luminosa): `imagens/hero_dona_ines.png`
+  - Nossa Origem (Atelier / Amizade / Criação): `imagens/origem_atelier.png`
 
 ---
 
 ## 📂 Estrutura do Repositório
 ```text
 bendita_escrita/
-├── README.md                          # Guia principal do repositório
-├── PROJECT.md                         # Especificação completa e escopo (PRD)
-├── Briefing_Site_Bendita_Escrita.docx # Briefing fornecido pela marca
-└── imagens/                           # Recursos visuais e catálogo
+├── README.md                      # Guia principal do repositório
+├── PROJECT.md                     # Especificação completa e PRD consolidado
+├── start.md (ou updates/...)      # Briefing original e histórico de atualizações
+├── imagens/                       # Recursos visuais e catálogo ativos no site
+├── index.html                     # Página principal
+├── style.css                      # Estilos da aplicação
+└── app.js                         # Lógica e catálogo de produtos
 ```
 
 ---
 
 ## 🔗 Links Úteis
 - **Instagram:** [@benditaescrita](https://www.instagram.com/benditaescrita/)
+- **WhatsApp Oficial (Gi):** [+55 35 98437-5137](https://wa.me/5535984375137)
