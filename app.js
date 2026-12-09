@@ -102,7 +102,46 @@ document.addEventListener("DOMContentLoaded", () => {
   setupFilters();
   setupModal();
   setupMobileMenu();
+  setupAnalyticsTracking();
 });
+
+function setupAnalyticsTracking() {
+  const navCta = document.querySelector(".nav-cta");
+  if (navCta) {
+    navCta.addEventListener("click", () => {
+      if (typeof gtag === 'function') {
+        gtag('event', 'click_comprar_header', {
+          'event_category': 'ecommerce',
+          'event_label': 'Header Comprar pelo WhatsApp'
+        });
+      }
+      if (window.dataLayer) {
+        window.dataLayer.push({
+          'event': 'click_comprar_header',
+          'label': 'Header Comprar pelo WhatsApp'
+        });
+      }
+    });
+  }
+
+  const floatBtn = document.querySelector(".whatsapp-float");
+  if (floatBtn) {
+    floatBtn.addEventListener("click", () => {
+      if (typeof gtag === 'function') {
+        gtag('event', 'click_whatsapp_float', {
+          'event_category': 'engagement',
+          'event_label': 'Floating WhatsApp'
+        });
+      }
+      if (window.dataLayer) {
+        window.dataLayer.push({
+          'event': 'click_whatsapp_float',
+          'label': 'Floating WhatsApp'
+        });
+      }
+    });
+  }
+}
 
 function setupMobileMenu() {
   const toggleBtn = document.querySelector(".mobile-menu-toggle");
@@ -164,6 +203,19 @@ function setupFilters() {
 }
 
 function buyViaWhatsApp(productTitle) {
+  if (typeof gtag === 'function') {
+    gtag('event', 'click_comprar', {
+      'event_category': 'ecommerce',
+      'event_label': productTitle
+    });
+  }
+  if (window.dataLayer) {
+    window.dataLayer.push({
+      'event': 'click_comprar',
+      'product_title': productTitle
+    });
+  }
+
   const isCaneca = productTitle.toLowerCase().includes("caneca");
   const produtoTipo = isCaneca ? "caneca" : "bag";
   const message = encodeURIComponent(`Oi! Vim pelo site da Bendita Escrita e gostaria de comprar a ${produtoTipo} ${productTitle}.`);
